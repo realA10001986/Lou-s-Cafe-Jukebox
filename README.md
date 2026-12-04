@@ -19,7 +19,7 @@ Firmware features include
   - basic audio streaming (ShoutCast ICY over HTTP; audio/mpeg only, maximum bitrate 128kbps; HTTPS not supported)
   - Remote Mode: The Jukebox can remote control other music players through HA/MQTT
 - Jog dials for track and stream selection, organized Jukebox-style (letter and number)
-- advanced network-accessible [Config Portal](#the-config-portal) for setup (http://jb.local)
+- advanced network-accessible [Web Portal](#the-web-portal) for setup (http://jb.local)
 - [wireless communication](#bttf-network-bttfn) with [Time Circuits Display](https://circuitsetup.us/product/complete-time-circuits-display-kit/); used for remote control through TCD keypad
 - [Home Assistant](#home-assistant--mqtt) (MQTT) support. Used for remote-controlling the Jukebox, as well as for the Jukebox to control third-party HA/MQTT-aware media players in Remote Mode.
 - built-in OTA installer for firmware updates
@@ -34,17 +34,17 @@ For information on installing or updating the firmware of your Jukebox, see [her
 
 >Since the SD card on the control board is inaccessible after assembling the Jukebox, installing a microSD extension (like [this one](https://www.amazon.com/Memory-Micro-SD-Female-Extension-Extender/dp/B09MS85FQ3/)) is recommended.
 
-The second step is to establish access to the Jukebox's configuration website ("Config Portal"):
+The second step is to establish access to the Jukebox's configuration website ("Web Portal"):
 
 - Power up your Jukebox and wait a few seconds.
 - Connect your computer or handheld device to the WiFi network "JB-AP".
-- Navigate your browser to http://jb.local or http://192.168.4.1 to enter the Config Portal.
+- Navigate your browser to http://jb.local or http://192.168.4.1 to enter the Web Portal.
 
 ### Connecting to a WiFi network
 
 Your Jukebox knows two ways of WiFi operation: Either it creates its own WiFi network or it connects to a pre-existing WiFi network.
 
-As long as your Jukebox is unconfigured, it creates its own WiFi network named "JB-AP". This mode of operation is called **"Access point mode"** or **"AP-mode"**. In this mode, computers/handhelds can connect to your Jukebox in order to access the Config Portal, but ways of communication end right here. There is no inter-prop-communication ([BTTFN](#bttf-network-bttfn)), no [HA/MQTT](#home-assistant--mqtt) and no streaming.
+As long as your Jukebox is unconfigured, it creates its own WiFi network named "JB-AP". This mode of operation is called **"Access point mode"** or **"AP-mode"**. In this mode, computers/handhelds can connect to your Jukebox in order to access the Web Portal, but ways of communication end right here. There is no inter-prop-communication ([BTTFN](#bttf-network-bttfn)), no [HA/MQTT](#home-assistant--mqtt) and no streaming.
  
 ![APmode](img/apmode.png)
 
@@ -55,7 +55,7 @@ It is ok to leave it in AP-mode, predominantly if used stand-alone. To keep oper
 
 >Please do not leave computers/handhelds permanently connected to the Jukebox in AP-mode. These devices might think they are connected to the internet and therefore hammer the Jukebox with DNS and HTTP requests which might lead to disruptions.
 
->If you wish for your device to remain in AP-mode, please select a suitable WiFi channel on the Config Portal's "WiFi Configuration" page. See [here](#-wifi-channel).
+>If you wish for your device to remain in AP-mode, please select a suitable WiFi channel on the Web Portal's "WiFi Configuration" page. See [here](#-wifi-channel).
 
 > In AP-mode, the Jukebox can switch off WiFi to save power. See [here](#wifi-power-saving-features).
 
@@ -88,22 +88,22 @@ If you have a TCD, you can connect your Jukebox to the TCD's own WiFi network:
 
 ![STAmode-car](img/stamode-car.png)
 
-After completing WiFi setup, your Jukebox is ready for use; you can also continue configuring it to your personal preferences through the Config Portal.
+After completing WiFi setup, your Jukebox is ready for use; you can also continue configuring it to your personal preferences through the Web Portal.
 
-## The Config Portal
+## The Web Portal
 
-The "Config Portal" is the Jukebox's configuration web site. 
+The "Web Portal" is the Jukebox's configuration web site. 
 
-| ![The Config Portal](img/cpm.png) |
+| ![The Web Portal](img/cpm.png) |
 |:--:| 
-| *The Config Portal's main page* |
+| *The Web Portal's main page* |
 
 It can be accessed as follows:
 
 #### If the Jukebox is in AP mode
 
 - Connect your computer or handheld device to the WiFi network "JB-AP".
-- Navigate your browser to http://jb.local or http://192.168.4.1 to enter the Config Portal.
+- Navigate your browser to http://jb.local or http://192.168.4.1 to enter the Web Portal.
 - (For proper operation, please disconnect your computer or handheld from JB-AP when you are done with configuring your Jukebox. These devices can cause high network traffic, resulting in severe performance penalties.)
 
 #### If the Jukebox is connected to a WiFi network
@@ -111,11 +111,11 @@ It can be accessed as follows:
 - Connect your handheld/computer to the same (WiFi) network to which the Jukebox is connected, and
 - navigate your browser to http://jb.local  <details><summary>More...</summary>
 
-  >Accessing the Config Portal through this address requires the operating system of your handheld/computer to support Bonjour/mDNS: Windows 10 version TH2     (1511) [other sources say 1703] and later, Android 13 and later; MacOS and iOS since the dawn of time.
+  >Accessing the Web Portal through this address requires the operating system of your handheld/computer to support Bonjour/mDNS: Windows 10 version TH2     (1511) [other sources say 1703] and later, Android 13 and later; MacOS and iOS since the dawn of time.
 
-  >If connecting to http://jb.local fails due to a name resolution error, you need to find out the Jukebox' IP address: While fake power is off, press the middle button ("Jog dial 1") and listen, the IP address will be spoken out loud. Then, on your handheld or computer, navigate to http://a.b.c.d (a.b.c.d being the IP address as read out loud by the Jukebox) in order to enter the Config Portal.</details>
+  >If connecting to http://jb.local fails due to a name resolution error, you need to find out the Jukebox' IP address: While fake power is off, press the middle button ("Jog dial 1") and listen, the IP address will be spoken out loud. Then, on your handheld or computer, navigate to http://a.b.c.d (a.b.c.d being the IP address as read out loud by the Jukebox) in order to enter the Web Portal.</details>
 
-A full reference of the Config Portal is [here](#appendix-a-the-config-portal).
+A full reference of the Web Portal is [here](#appendix-a-the-web-portal).
 
 ## Basic Operation
 
@@ -192,7 +192,7 @@ Due to memory and CPU speed limitations, the streaming feature is, unfortunately
 - only http (not https) is supported; however, many streams broadcast on both, so try http even if the links says https.
 - a _good_ WiFi and internet connection is required due to a small buffer.
 
-The stream URLs are configured in the Config Portal under [Streaming Settings](#streaming-settings). 
+The stream URLs are configured in the Web Portal under [Streaming Settings](#streaming-settings). 
 
 Streams are selected like tracks in Music Player mode.
 
@@ -200,7 +200,7 @@ Streams are selected like tracks in Music Player mode.
 
 In Remote Mode, the Jukebox can control a remote HomeAssistant/MQTT-enabled music player.
 
-The MQTT topics and messages for control are configured in the Config Portal under [HA/MQTT Settings](#settings-for-remote-mode).  
+The MQTT topics and messages for control are configured in the Web Portal under [HA/MQTT Settings](#settings-for-remote-mode).  
 
 If the remote player supports a somewhat complete [backchannel](#-remote-player-backchannel), track selection works just like in Music Player mode: Jog dials 1 and 2 select letter and number, pressing the button selects the chosen track and starts play-back. If there is no compatible backchannel, only "play", "stop", "next" and "prev" are supported through the jog dials.
 
@@ -219,9 +219,9 @@ The following sounds are time-sync'd to display action. If you decide to substit
 
 ### Installing Replacement Audio Files
 
-Replacements can either be uploaded through the Config Portal or copied to the SD card’s root folder using a computer.
+Replacements can either be uploaded through the Web Portal or copied to the SD card’s root folder using a computer.
 
-Uploading through the Config Portal works like this: On the main menu, click "Update & Upload". Afterwards choose one or more mp3 files to upload using the _bottom_ file selector, and click "UPLOAD". The firmware will store the uploaded mp3 files on the SD card.
+Uploading through the Web Portal works like this: On the main menu, click "Update & Upload". Afterwards choose one or more mp3 files to upload using the _bottom_ file selector, and click "UPLOAD". The firmware will store the uploaded mp3 files on the SD card.
 
 To delete a file from the SD card, upload a file whose name is prefixed with "delete-". For example: To delete "startup.mp3" from the SD card, upload a file named "delete-startup.mp3"; the file's contents does not matter, so it's easiest to use a newly created empty file. The firmware detects the "delete-" part and, instead of storing the uploaded file, it throws it away and deletes "startup.mp3" from the SD card.
 
@@ -251,7 +251,7 @@ BTTFN requires the props all to be connected to the same network, such as, for e
 >The term "WiFi network" is used for both "WiFi network" and "ip subnet" here for simplicity reasons. However, for BTTFN communication, the devices must be on the same IP subnet, regardless of how they take part in it: They can be connected to different WiFi networks, if those WiFi networks are part of the same ip subnet.
 </details>
 
-To connect your Jukebox to the TCD, just enter the TCD's hostname - usually "timecircuits" - in the **_Hostname or IP address of TCD_** field in the Jukebox's Config Portal. On the TCD, no special configuration is required. 
+To connect your Jukebox to the TCD, just enter the TCD's hostname - usually "timecircuits" - in the **_Hostname or IP address of TCD_** field in the Jukebox's Web Portal. On the TCD, no special configuration is required. 
   
 Afterwards, the Jukebox and the TCD can communicate wirelessly and 
 - the Jukebox can be remote controlled through the TCD's keypad (command codes 5xxx),
@@ -353,7 +353,7 @@ The Jukebox can be controlled through messages sent to topic bttf/_hostname_/cmd
 - ```POWER_CONTROL_ON```: Take over Fake-Power control; POWER_xx commands now control Fake-Power.
 - ```POWER_CONTROL_OFF```: Release Fake-Power control
 - ```POWER_ON```, ```POWER_OFF```: Switch Fake-Power on or off, respectively.
-- ```NIGHTMODE_ON```, ```NIGHTMODE_OFF```: Switches night mode on/off. These commands are only executed if no TCD is connected through BTTFN, or the option _Follow TCD night-mode_ is unchecked in the Config Portal.
+- ```NIGHTMODE_ON```, ```NIGHTMODE_OFF```: Switches night mode on/off. These commands are only executed if no TCD is connected through BTTFN, or the option _Follow TCD night-mode_ is unchecked in the Web Portal.
 
 ### Setup
 
@@ -361,7 +361,7 @@ MQTT requires a "broker" such as [mosquitto](https://mosquitto.org/), [Cassandan
 
 ![STAmode-mqtt](img/stamode-mqtt.png)
 
-The broker's address needs to be configured in the Config Portal. It can be specified by either domain or IP (IP preferred). The default port is 1883. If a different port is to be used, append a ":" followed by the port number to the domain/IP, such as "192.168.1.5:1884". 
+The broker's address needs to be configured in the Web Portal. It can be specified by either domain or IP (IP preferred). The default port is 1883. If a different port is to be used, append a ":" followed by the port number to the domain/IP, such as "192.168.1.5:1884". 
 
 If your broker supports protocol version 3.1.1, stick with 3.1.1. Version 5.0 has no advantages, but more overhead.
 
@@ -371,7 +371,7 @@ Limitations: TLS/SSL not supported; ".local" domains (MDNS, Bonjour) not support
 
 ## WiFi Power Saving Features
 
-The Config Portal offers an option for WiFi power saving for AP-mode (ie when the device acts as an access point). This option configures a timer after whose expiration WiFi is switched off; the device is no longer transmitting or receiving data over WiFi.
+The Web Portal offers an option for WiFi power saving for AP-mode (ie when the device acts as an access point). This option configures a timer after whose expiration WiFi is switched off; the device is no longer transmitting or receiving data over WiFi.
 
 The timer can be set to 0 (which disables it; WiFi is never switched off; this is the default) or 10-99 minutes. 
 
@@ -390,7 +390,7 @@ First, download main firmware and sound-pack. Both files are in every [Release p
 ### Main firmware
 
 To update the main firmware of your Jukebox, 
-- enter the [Config Portal](#the-config-portal),
+- enter the [Web Portal](#the-web-portal),
 - click on "Update & Upload",
 - select the downloaded main firmware file in the _top_ file selector, and
 - click on *Update*.
@@ -402,12 +402,12 @@ If you are using a fresh ESP32, please go <a href="https://install.out-a-ti.me">
 
 ### Sound-pack installation
 
-After updating the main firmware, there will be a notification on the Config Portal (and the red LED will signal "SOS", ie three short blinks, three long blinks, three short blinks, during boot) when/if the sound-pack also needs to be updated. 
+After updating the main firmware, there will be a notification on the Web Portal (and the red LED will signal "SOS", ie three short blinks, three long blinks, three short blinks, during boot) when/if the sound-pack also needs to be updated. 
 
 _Installing the sound-pack requires an [SD card](#initial-configuration)._
 
 To update the sound-pack of your Jukebox, 
-- enter the [Config Portal](#the-config-portal),
+- enter the [Web Portal](#the-web-portal),
 - click on "Update & Upload",
 - select the JBA-JBxx.bin file in the _top_ file selector, and
 - click on *Upload*.
@@ -423,7 +423,7 @@ Alternatively, you can install the sound-pack the following way:
 
 ---
 
-## Appendix A: The Config Portal
+## Appendix A: The Web Portal
 
 ### Main page
 
@@ -477,7 +477,7 @@ Number of times the firmware tries to reconnect to a WiFi network, before fallin
 
 ##### &#9193; Hostname
 
-The device's hostname in the WiFi network. Defaults to 'jb'. This also is the domain name at which the Config Portal is accessible from a browser in the same local network. The URL of the Config Portal then is http://<i>hostname</i>.local (the default is http://jb.local)
+The device's hostname in the WiFi network. Defaults to 'jb'. This also is the domain name at which the Web Portal is accessible from a browser in the same local network. The URL of the Web Portal then is http://<i>hostname</i>.local (the default is http://jb.local)
 
 The hostname is also used in MQTT topic names: The command topic is **bttf/_hostname_/cmd**, the backchannel **bttf/_hostname_/mpstatus**.
 
@@ -555,9 +555,9 @@ _Please leave this option checked. It is safe to have this option checked even w
 If this is checked, some settings are stored on the SD card. This helps to minimize write operations to the internal flash memory and to prolong the lifetime of your Jukebox. Apart from Flash Wear, there is another reason for using an SD card for settings: The Jukebox needs to save data from time to time. Writing data to internal flash memory can cause delays of up to 1.5 seconds, which interrupt sound playback and have other undesired effects.
 
 If you want copy settings from one SD card to another, do as follows:
-- With the old SD card still in the slot, enter the Config Portal, turn off _Save secondary settings on SD_, and click "SAVE".
+- With the old SD card still in the slot, enter the Web Portal, turn off _Save secondary settings on SD_, and click "SAVE".
 - After the Jukebox has rebooted, power it down, and swap the SD card for your new one.
-- Power-up the Jukebox, enter the Config Portal, re-enable _Save secondary settings on SD_, and click "SAVE".
+- Power-up the Jukebox, enter the Web Portal, re-enable _Save secondary settings on SD_, and click "SAVE".
 
 ##### &#9193; Wait for fake-power-on upon boot
 
