@@ -28,7 +28,7 @@ For information on installing or updating the firmware of your Jukebox, see [her
 
 ## Initial Configuration
 
-**Some key features of your Jukebox require an SD card.** The first step is therefore to put a **good-quality** ("endurance", "industrial", "long life", ...) **microSD card into the card slot**. The SD card can, of course, carry your custom [sound](#sound-substitution) and [music](#the-music-player) files, but should otherwise be empty, and must be inserted before powering up the Jukebox. It is not recognized if inserted while the Jukebox is running. Furthermore, do not remove the SD card while the Jukebox is powered.
+**Some key features of your Jukebox require an SD card.** The first step is therefore to put a **good-quality** ("endurance", "industrial", "long life", ...) **microSD card into the card slot**. The SD card can, of course, carry your custom [music](#mode-1-music-player) and [sound](#sound-substitution) files, but should otherwise be empty, and must be inserted before powering up the Jukebox. It is not recognized if inserted while the Jukebox is running. Furthermore, do not remove the SD card while the Jukebox is powered.
 
 >SD/SDHC/SDXC cards up to 32GB are supported. Card needs to be FAT32-formatted (not exFAT). Transcend, Sandisk Industrial and Ultra, Verbatim Premium and Samsung Pro Endurance SDHC cards usually work fine. Some SD cards might not be recognized due to off-specs initialization quirks. SDUC cards are not supported.
 
