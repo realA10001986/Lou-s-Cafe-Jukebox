@@ -410,7 +410,7 @@ To update the sound-pack of your Jukebox,
 - enter the [Web Portal](#the-web-portal),
 - click on "Update & Upload",
 - select the JBA-JBxx.bin file in the _top_ file selector, and
-- click on *Upload*.
+- click on *Update*.
 
 <details>
 <summary>Alternative way</summary>
