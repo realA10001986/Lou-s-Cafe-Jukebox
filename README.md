@@ -19,7 +19,7 @@ Firmware features include
   - basic audio streaming (ShoutCast ICY over HTTP; audio/mpeg only, maximum bitrate 128kbps; HTTPS not supported)
   - Remote Mode: The Jukebox can remote control other music players through HA/MQTT
 - Jog dials for track and stream selection, organized Jukebox-style (letter and number)
-- advanced network-accessible [Web Portal](#the-web-portal) for setup (http://jb.local)
+- advanced network-accessible [Web Portal](#the-web-portal) for <!--remote control and-->setup (http://jb.local)
 - [wireless communication](#bttf-network-bttfn) with [Time Circuits Display](https://circuitsetup.us/product/complete-time-circuits-display-kit/); used for remote control through TCD keypad
 - [Home Assistant](#home-assistant--mqtt) (MQTT) support. Used for remote-controlling the Jukebox, as well as for the Jukebox to control third-party HA/MQTT-aware media players in Remote Mode.
 - built-in OTA installer for firmware updates
@@ -92,7 +92,7 @@ After completing WiFi setup, your Jukebox is ready for use; you can also continu
 
 ## The Web Portal
 
-The "Web Portal" is the Jukebox's configuration web site. 
+The "Web Portal" is the Jukebox's configuration web site. <!-- It features a Dash Board for remote control and provides pages to configure your Jukebox. -->
 
 | ![The Web Portal](img/cpm.png) |
 |:--:| 
@@ -230,6 +230,18 @@ For technical reasons, the Jukebox must reboot after mp3 files are uploaded in t
 The maximum bitrate for mp3 files is 128kbps. 
 
 The uploaded files are stored to the root folder of the SD card, so this way of uploading cannot be used to upload music for the Music Player. 
+
+<!--
+## The Dash Board
+
+The Dash Board is a page on the Web Portal that allows controlling many of the Jukebox' features, such as selecting the mode of operation, changing the volume, controlling the music player, and more.
+
+...Pic...
+
+Remarks:
+- A red "X" after clicking a button means a feature is unavailable at the time or the action failed.
+- If you see a padlock and a "reload" symbol, the Dash Board is locked and you need to reload the page in order to unlock it. 
+-->
 
 ## Connecting a Time Circuits Display
 
@@ -426,6 +438,11 @@ Alternatively, you can install the sound-pack the following way:
 ## Appendix A: The Web Portal
 
 ### Main page
+<!--
+##### &#9193; Dash Board
+
+This enters the [Dash Board](#the-dash-board).
+-->
 
 ##### &#9193; WiFi Configuration
 
