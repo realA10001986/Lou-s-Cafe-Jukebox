@@ -396,7 +396,7 @@ After WiFi has been switched off due to timer expiration, it can be re-enabled b
 The firmware consists of two parts: The main firmware, and a sound-pack.
 
 First, download main firmware and sound-pack. Both files are in every [Release package](https://github.com/realA10001986/Jukebox/releases/latest), and named
-- "**jukebox-A10001986-Vx.xx.bin**", and
+- "**jukebox-Vx.xx.bin**", and
 - "**JBA-JBxx.bin**".
 
 ### Main firmware
@@ -409,12 +409,12 @@ To update the main firmware of your Jukebox,
 
 <details>
 <summary>Installing on a fresh ESP32...</summary>
-If you are using a fresh ESP32, please go <a href="https://install.out-a-ti.me">here</a> and follow the instructions or - if you are a nerd and want to deal with source code, compilers'n'stuff - see <a href="https://github.com/realA10001986/Jukebox/blob/master/jukebox-A10001986/jukebox-A10001986.ino">jukebox-A10001986.ino</a> for detailed build and upload information.
+If you are using a fresh ESP32, please go <a href="https://install.out-a-ti.me">here</a> and follow the instructions or - if you are a nerd and want to deal with source code, compilers'n'stuff - see <a href="https://github.com/realA10001986/Jukebox/blob/master/jukebox/jukebox.ino">jukebox.ino</a> for detailed build and upload information.
 </details>
 
 ### Sound-pack installation
 
-After updating the main firmware, there will be a notification on the Web Portal (and the red LED will signal "SOS", ie three short blinks, three long blinks, three short blinks, during boot) when/if the sound-pack also needs to be updated. 
+After updating the main firmware, the sound-pack also needs to be updated. 
 
 _Installing the sound-pack requires an [SD card](#initial-configuration)._
 
@@ -680,7 +680,7 @@ Examples:<br />
 JSON, volume as fraction: ```{"volume":{F}}``` <br />
 Plain string, volume as percentage: ```VOLUME_{P}``` <br />
 
-For CircuitSetup/A10001986 props (TCD, Flux Capacitor, Dash Gauges, VSR), the values must be:
+For CircuitSetup/ props (TCD, Flux Capacitor, Dash Gauges, VSR), the values must be:
 - Topics all set to **bttf/_XX_/cmd** (where XX is either **tcd**, **fc**, **dg** or **vsr**)
 - Play: ```MP_PLAY```
 - Stop: ```MP_STOP```
@@ -719,7 +719,7 @@ The feedback data can contain the following fields:
 
 The entered _values_ for State and Shuffle mode are interpreted as strings. Leave the _value_ fields empty if the information comes as boolean. (Writing "true" into the _value_ field will not work if the transmitted data isn't a string.)
 
-For CircuitSetup/A10001986 props (TCD, Flux Capacitor, Dash Gauges, VSR), the values must be:
+For CircuitSetup/ props (TCD, Flux Capacitor, Dash Gauges, VSR), the values must be:
 - Topic: **bttf/_XX_/mpstatus** (where XX is either **tcd**, **fc**, **dg** or **vsr**)
 - State key ```S```, value 'playing' ```P```, value 'off' ```O``` (letter O)
 - Current track: ```C```
