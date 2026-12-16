@@ -395,7 +395,7 @@ After WiFi has been switched off due to timer expiration, it can be re-enabled b
 
 The firmware consists of two parts: The main firmware, and a sound-pack.
 
-First, download main firmware and sound-pack. Both files are in every [Release package](https://github.com/realA10001986/Jukebox/releases/latest), and named
+First, download main firmware and sound-pack. Both files are in every [Release package](https://github.com/realA10001986/Lou-s-Cafe-Jukebox/releases/latest), and named
 - "**jukebox-Vx.xx.bin**", and
 - "**JBA-JBxx.bin**".
 
@@ -409,7 +409,7 @@ To update the main firmware of your Jukebox,
 
 <details>
 <summary>Installing on a fresh ESP32...</summary>
-If you are using a fresh ESP32, please go <a href="https://install.out-a-ti.me">here</a> and follow the instructions or - if you are a nerd and want to deal with source code, compilers'n'stuff - see <a href="https://github.com/realA10001986/Jukebox/blob/master/jukebox/jukebox.ino">jukebox.ino</a> for detailed build and upload information.
+If you are using a fresh ESP32, please go <a href="https://install.out-a-ti.me">here</a> and follow the instructions or - if you are a nerd and want to deal with source code, compilers'n'stuff - see <a href="https://github.com/realA10001986/Lou-s-Cafe-Jukebox/blob/master/jukebox/jukebox.ino">jukebox.ino</a> for detailed build and upload information.
 </details>
 
 ### Sound-pack installation
