@@ -236,7 +236,9 @@ The uploaded files are stored to the root folder of the SD card, so this way of 
 
 The Dash Board is a page on the Web Portal that allows controlling many of the Jukebox' features, such as selecting the mode of operation, changing the volume, controlling the music player, and more.
 
-...Pic...
+| [<img src="img/db.png">](img/db_full.png) |
+|:--:| 
+| *Click for full screenshot* |
 
 Remarks:
 - A red "X" after clicking a button means a feature is unavailable at the time or the action failed.
